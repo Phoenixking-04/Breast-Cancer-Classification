@@ -37,6 +37,3 @@ git clone https://github.com/Phoenixking-04/Breast-Cancer-Classification.git
 pip install numpy pandas scikit-learn matplotlib seaborn jupyter
 jupyter notebook breast_cancer_final.ipynb
 ```
-
----
-> 🔗 Developer: [Kalyankumar Sandireddy](https://kalyankumar-sandireddy.online)
